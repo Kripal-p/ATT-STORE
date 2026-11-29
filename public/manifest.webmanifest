@@ -1,0 +1,17 @@
+{
+  "name": "ATT Store",
+  "short_name": "ATT Store",
+  "description": "A simple mobile-first storefront.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#f7f5f0",
+  "icons": [
+    {
+      "src": "/store-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
